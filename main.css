@@ -1,0 +1,185 @@
+main{
+    background-color: #0a0b1a;
+    color: white;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 20px;
+}
+.main-on-heading{
+    opacity: 0.7;
+}
+
+.main-heading{
+    font-size: 3.5rem;
+}
+.main-content-btn{
+    margin-top: 10px;
+    padding-bottom: 10px;
+}
+.main-content-btn button{
+    font-size: large;
+    padding: 10px;
+    border-radius: 7px;
+    background-color: #f8961e;
+    color: white;
+    margin-right: 10px;
+}
+.main-content-btn button:last-child{
+    background-color: #3a3a46;
+    border: none;
+}
+
+.cards-section {
+    background-color: #f9f9f9;
+    padding: 40px 20px;
+}
+
+.cards-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px) rotate(2deg);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    background-color: #0a0b1a;
+    color: white;
+}
+
+.card:hover h3,
+.card:hover p {
+    color: white;
+}
+
+.card-icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #333;
+    font-size: 1.5rem;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+    main {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .main-heading {
+        font-size: 2rem;
+    }
+    .main-content-btn {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .main-content-btn button {
+        width: 100%;
+        max-width: 200px;
+    }
+    .cards-section .container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.profiles-section {
+    background-color: #0a0b1a;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.profiles-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.profiles-section h2 {
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+}
+
+.profiles-section .container > div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.profile {
+    background-color: #1a1a2e;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.profile h3 {
+    margin-bottom: 5px;
+    color: #f8961e;
+}
+
+.profile p:first-of-type {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.profile p:last-of-type {
+    color: #ccc;
+}
+
+@media (max-width: 768px) {
+    .profiles-section .container > div {
+        grid-template-columns: 1fr;
+    }
+}
+
+footer {
+    background-color: #0a0b1a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-links a {
+    color: #f8961e;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+@media (max-width: 768px) {
+    footer .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .footer-links {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+}
